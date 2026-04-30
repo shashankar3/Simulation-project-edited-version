@@ -1,19 +1,30 @@
 Discrete-Event Simulation of a Production System
 
 1. Overview
-This project implements a discrete-event simulation of a single-machine production system using Python and SimPy.
 
-Jobs arrive randomly, are queued, and processed by a machine. The simulation captures key production dynamics such as machine utilization, waiting time, and the impact of breakdowns and repairs.
+This project implements a discrete-event simulation of a single-machine production system using SimPy.
+
+The simulation models:
+a. stochastic job arrivals
+b. job processing with variable durations
+c. machine breakdowns during processing
+d. repair and resumption of interrupted jobs
+e. queue buildup due to system disruptions
+
+The system is modeled as an open system, where job arrivals continue independently of machine state, allowing queue accumulation during breakdown periods.
 
 2. Features
 a. Discrete-event simulation using SimPy
 b. FIFO (First-In-First-Out) job queue
-c. Stochastic job arrivals and processing times
-d. Machine states: IDLE, PROCESSING, BROKEN, REPAIRING
-e. Performance metrics:
+c. Step-based processing allowing interruption  
+d. Stochastic breakdown and repair modeling 
+e. Stochastic job arrivals and processing times
+f. Machine states: IDLE, PROCESSING, BROKEN, REPAIRING
+g. Performance metrics:
     1. Machine utilization
     2. Average waiting time
     3. Total jobs processed
+
 
 
 3. Requirements
